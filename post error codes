@@ -1,0 +1,9 @@
+post error codes	
+error codes	meaning
+2 short beeps-> 	post error
+no beep	->power supply issue
+continuous beep->	memory problem
+repeating short beeps->	motherboard problem or power supply fault
+1 long beep and 1 short beep->	motherboard problem
+1 long beep and 2 or 3 short beeps->	video adapter error
+3 long beeps-> 	keyboard issue
